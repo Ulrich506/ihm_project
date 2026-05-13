@@ -1,0 +1,13 @@
+# Dossiers système et IDE
+    .vscode/
+    .DS_Store
+    Thumbs.db
+
+    # WAMP/Logs
+    *.log
+    
+    # Fichiers de config sensibles (si tu en as)
+    backend/config/db_local.php
+    ```
+
+---
